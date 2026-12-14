@@ -1,4 +1,4 @@
-![FAQ4u Plugin banner](images/banner-1544x500-FAQ4u.jpeg)
+<img src="images/banner-1544x500-FAQ4u.jpeg" alt="FAQ4u" />
 
 # FAQ4u
 
@@ -17,7 +17,7 @@ Native HTML5 <details> & <summary> Accordions (Zero jQuery/JS Bloat):
 
     Following ClassicPress 2.5–2.8's modern, accessible HTML5 architecture, using native <details> elements gives you smooth, accessible, keyboard-friendly accordions out of the box—enhanced with a tiny vanilla JS script for optional "Expand All / Collapse All" buttons, live keyword filtering, and deep-linking (#faq-permian-basin automatically opens that exact question when shared).
 
-![square icon](images/icon-512x512-faq4u.jpeg)
+<img src="images/icon-512x512-faq4u.jpeg" width="150" alt="FAQ4u"/>
 
  Flexible Shortcode System:
 
