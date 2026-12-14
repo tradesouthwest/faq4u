@@ -1,3 +1,5 @@
+![FAQ4u Plugin banner](images/banner-1544x500-FAQ4u.png)
+
 # FAQ4u
 
 FAQ page builder built for ClassicPress 2.0–2.8+ with zero Gutenberg dependencies and pure HTML5/vanilla JS.
@@ -14,6 +16,8 @@ Native Custom Post Type (faq4u_item) + Custom Taxonomy (faq4u_category):
 Native HTML5 <details> & <summary> Accordions (Zero jQuery/JS Bloat):
 
     Following ClassicPress 2.5–2.8's modern, accessible HTML5 architecture, using native <details> elements gives you smooth, accessible, keyboard-friendly accordions out of the box—enhanced with a tiny vanilla JS script for optional "Expand All / Collapse All" buttons, live keyword filtering, and deep-linking (#faq-permian-basin automatically opens that exact question when shared).
+
+![square icon](images/icon-512x512-faq4u.png)
 
  Flexible Shortcode System:
 
