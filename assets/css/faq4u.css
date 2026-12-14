@@ -1,0 +1,323 @@
+.faq4u-container {
+	--f4u-bg: #ffffff;
+	--f4u-surface: #f8fafc;
+	--f4u-border: #e2e8f0;
+	--f4u-border-strong: #cbd5e1;
+	--f4u-text: #0f172a;
+	--f4u-muted: #475569;
+	--f4u-accent: #0f766e;
+	--f4u-accent-soft: #f0fdfa;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+	color: var(--f4u-text);
+	margin: 1.75rem 0;
+	line-height: 1.6;
+}
+
+/* Toolbar & Category Filter Pills */
+.faq4u-toolbar {
+	background: var(--f4u-surface);
+	border: 1px solid var(--f4u-border);
+	border-radius: 8px;
+	padding: 1rem;
+	margin-bottom: 1.75rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.85rem;
+}
+
+.faq4u-cat-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.45rem;
+}
+
+.faq4u-cat-pill {
+	appearance: none;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	border: 1px solid var(--f4u-border);
+	background: var(--f4u-bg);
+	color: var(--f4u-muted);
+	font-size: 0.84rem;
+	font-weight: 500;
+	padding: 0.4rem 0.8rem;
+	border-radius: 999px;
+	cursor: pointer;
+	transition: all 0.15s ease;
+}
+
+.faq4u-cat-pill:hover {
+	border-color: #94a3b8;
+	color: var(--f4u-text);
+}
+
+.faq4u-cat-pill.is-active {
+	background: var(--f4u-text);
+	border-color: var(--f4u-text);
+	color: #ffffff;
+}
+
+.faq4u-pill-count {
+	font-size: 0.72rem;
+	font-weight: 700;
+	padding: 0.05rem 0.4rem;
+	border-radius: 999px;
+	background: rgba(148, 163, 184, 0.2);
+}
+
+.faq4u-cat-pill.is-active .faq4u-pill-count {
+	background: rgba(255, 255, 255, 0.2);
+	color: #ffffff;
+}
+
+.faq4u-utility-row {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.faq4u-search-wrap {
+	flex: 1 1 260px;
+}
+
+.faq4u-search-input {
+	width: 100%;
+	max-width: 420px;
+	padding: 0.45rem 0.8rem;
+	font-size: 0.88rem;
+	border: 1px solid var(--f4u-border-strong);
+	border-radius: 6px;
+	background: var(--f4u-bg);
+	color: var(--f4u-text);
+}
+
+.faq4u-search-input:focus {
+	outline: 2px solid var(--f4u-accent);
+	outline-offset: -1px;
+}
+
+.faq4u-bulk-actions {
+	display: flex;
+	align-items: center;
+	gap: 0.45rem;
+	font-size: 0.82rem;
+}
+
+.faq4u-text-btn {
+	appearance: none;
+	background: none;
+	border: none;
+	padding: 0.2rem 0.35rem;
+	color: var(--f4u-accent);
+	font-weight: 600;
+	font-size: 0.82rem;
+	cursor: pointer;
+}
+
+.faq4u-text-btn:hover {
+	text-decoration: underline;
+}
+
+.faq4u-sep {
+	color: var(--f4u-border-strong);
+}
+
+/* Category Sections */
+.faq4u-sections {
+	display: flex;
+	flex-direction: column;
+	gap: 2.25rem;
+}
+
+.faq4u-section-header {
+	margin-bottom: 0.9rem;
+	padding-bottom: 0.6rem;
+	border-bottom: 2px solid var(--f4u-border);
+}
+
+.faq4u-section-title-row {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.5rem;
+}
+
+.faq4u-section-title {
+	margin: 0;
+	font-size: 1.25rem;
+	font-weight: 700;
+	color: var(--f4u-text);
+	letter-spacing: -0.01em;
+}
+
+.faq4u-section-badge {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.75rem;
+	font-weight: 600;
+	color: var(--f4u-accent);
+	background: var(--f4u-accent-soft);
+	border: 1px solid #99f6e4;
+	padding: 0.15rem 0.55rem;
+	border-radius: 4px;
+}
+
+.faq4u-section-desc {
+	margin: 0.35rem 0 0;
+	font-size: 0.88rem;
+	color: var(--f4u-muted);
+}
+
+/* Native HTML5 <details> Accordions */
+.faq4u-accordion-list {
+	display: flex;
+	flex-direction: column;
+	gap: 0.65rem;
+}
+
+.faq4u-item {
+	background: var(--f4u-bg);
+	border: 1px solid var(--f4u-border);
+	border-radius: 7px;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.faq4u-item:hover {
+	border-color: var(--f4u-border-strong);
+}
+
+.faq4u-item[open] {
+	border-color: var(--f4u-accent);
+	box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.faq4u-question {
+	list-style: none;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	padding: 0.95rem 1.15rem;
+	font-weight: 600;
+	font-size: 0.98rem;
+	color: var(--f4u-text);
+	cursor: pointer;
+	user-select: none;
+}
+
+.faq4u-question::-webkit-details-marker {
+	display: none;
+}
+
+.faq4u-question:focus-visible {
+	outline: 2px solid var(--f4u-accent);
+	outline-offset: -2px;
+	border-radius: 6px;
+}
+
+/* Plus / Minus Indicator */
+.faq4u-icon {
+	position: relative;
+	flex-shrink: 0;
+	width: 18px;
+	height: 18px;
+}
+
+.faq4u-icon::before,
+.faq4u-icon::after {
+	content: "";
+	position: absolute;
+	background: var(--f4u-accent);
+	border-radius: 2px;
+	transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.faq4u-icon::before {
+	top: 8px;
+	left: 2px;
+	width: 14px;
+	height: 2px;
+}
+
+.faq4u-icon::after {
+	top: 2px;
+	left: 8px;
+	width: 2px;
+	height: 14px;
+}
+
+.faq4u-item[open] .faq4u-icon::after {
+	transform: rotate(90deg);
+	opacity: 0;
+}
+
+/* Answer Body */
+.faq4u-answer {
+	border-top: 1px solid var(--f4u-border);
+	background: var(--f4u-surface);
+	border-bottom-left-radius: 7px;
+	border-bottom-right-radius: 7px;
+}
+
+.faq4u-answer-inner {
+	padding: 1rem 1.15rem 0.9rem;
+	font-size: 0.93rem;
+	color: #1e293b;
+}
+
+.faq4u-answer-inner p:first-child {
+	margin-top: 0;
+}
+
+.faq4u-answer-inner p:last-of-type {
+	margin-bottom: 0.5rem;
+}
+
+.faq4u-answer-inner code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.84em;
+	background: #e2e8f0;
+	padding: 0.12rem 0.38rem;
+	border-radius: 4px;
+	color: var(--f4u-text);
+}
+
+.faq4u-answer-meta {
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 0.5rem;
+}
+
+.faq4u-permalink {
+	font-size: 0.76rem;
+	font-weight: 600;
+	color: var(--f4u-muted);
+	text-decoration: none;
+}
+
+.faq4u-permalink:hover {
+	color: var(--f4u-accent);
+}
+
+.faq4u-empty-state,
+.faq4u-notice {
+	padding: 1.25rem;
+	text-align: center;
+	color: var(--f4u-muted);
+	background: var(--f4u-surface);
+	border: 1px solid var(--f4u-border);
+	border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+	.faq4u-question {
+		padding: 0.85rem 0.95rem;
+		font-size: 0.94rem;
+	}
+	.faq4u-answer-inner {
+		padding: 0.85rem 0.95rem;
+	}
+}
