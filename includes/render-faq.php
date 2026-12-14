@@ -96,7 +96,7 @@ function faq4u_render_shortcode( $atts ): string {
 					'menu_order' => $order,
 					'title'      => 'ASC',
 				),
-				'tax_query'      => array(
+				'tax_query'      => array(    // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query
 					array(
 						'taxonomy' => 'faq4u_category',
 						'field'    => 'term_id',
