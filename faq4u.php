@@ -6,7 +6,7 @@
  * Version:           1.0.0
  * Requires CP:       2.0
  * Requires PHP:      8.0
- * Author:            Degradation Index
+ * Author:            TradeSouthwest
  * License:           GPL-2.0-or-later
  * Text Domain:       faq4u
  */
